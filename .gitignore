@@ -1,0 +1,18 @@
+# Compiled binaries & build artifacts
+/ipa-signer
+/dist/
+*.test
+*.out
+
+# Sensitive Apple signing assets (NEVER commit certificates or profiles)
+apple证书/
+*.p12
+*.mobileprovision
+*.cer
+*.certSigningRequest
+*.ipa
+
+# OS & editor files
+.DS_Store
+.idea/
+.vscode/
